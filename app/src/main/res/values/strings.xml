@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_label">Jarvis Mobile Control</string>
+    <string name="accessibility_service_description">Allows Jarvis AI to perform user-initiated navigation actions such as Home, Back, Recents, Notifications, Quick Settings, and Screenshot when you speak or tap a command. Jarvis never collects private screen content or transmits it externally.</string>
+    <string name="notification_channel_name">Jarvis Voice Standby</string>
+    <string name="notification_channel_description">Shows when Jarvis AI foreground voice assistant session is active.</string>
+    <string name="notification_title">Jarvis AI Active</string>
+    <string name="notification_content">Tap to return to dashboard or stop voice session.</string>
+</resources>

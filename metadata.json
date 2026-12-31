@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Personal futuristic AI assistant with Hindi & English voice conversation, animated holographic AI face, 11 voice profiles, smart reasoning, and Android device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
